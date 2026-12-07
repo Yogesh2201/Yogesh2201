@@ -6,12 +6,11 @@
 
 I turn messy datasets into decisions someone can act on — and I report the flat lines, not just the findings.
 
+🌐 **Portfolio: [yogesh2201.github.io/portfolio](https://yogesh2201.github.io/portfolio/)**
+
 <p>
-  <a href="https://yogesh2201.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-0B5FC0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
   <a href="https://yogesh2201.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9%20Site-10243F?style=for-the-badge&logoColor=white" alt="Résumé site — Yogesh Kumar" />
+    <img src="https://img.shields.io/badge/Portfolio-0B5FC0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/yogesh-kumar-9b78b11b9">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
